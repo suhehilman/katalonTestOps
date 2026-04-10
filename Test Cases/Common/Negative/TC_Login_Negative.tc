@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Login_Negative</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>af13c897-999f-42bc-be47-978d29d0bbdf</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>475a9e7a-7f7e-4955-9d6a-a0d2a7296b48</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>af0a7f7c-29f9-4c88-9dac-a2306e59ca5a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'STANDARD_USER'</defaultValue>
+      <description></description>
+      <id>475a9e7a-7f7e-4955-9d6a-a0d2a7296b48</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'secret_sauce'</defaultValue>
+      <description></description>
+      <id>af0a7f7c-29f9-4c88-9dac-a2306e59ca5a</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

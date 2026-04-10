@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9c48c36f-4f86-44d1-a424-67e22dadc62b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1c604abf-22a2-4c05-8722-080c451a1f34</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>39beb688-b288-411e-ae79-6572923ad95e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>1c604abf-22a2-4c05-8722-080c451a1f34</id>
+      <masked>false</masked>
+      <name>bikeLight_price</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>39beb688-b288-411e-ae79-6572923ad95e</id>
+      <masked>false</masked>
+      <name>backpack_price</name>
+   </variable>
+</TestCaseEntity>

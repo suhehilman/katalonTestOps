@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Add_Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4bd33f1c-b232-4b0c-bdbd-466aec445efe</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>15bbda92-29b4-48fa-a17a-77ebf0169d07</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>findTestObject(null)</defaultValue>
+      <description></description>
+      <id>15bbda92-29b4-48fa-a17a-77ebf0169d07</id>
+      <masked>false</masked>
+      <name>object_product</name>
+   </variable>
+</TestCaseEntity>
